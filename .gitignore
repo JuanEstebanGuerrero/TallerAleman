@@ -1,0 +1,33 @@
+
+# Archivos compilados de Java
+target/
+*.class
+
+# Configuración local y credenciales
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Archivos y datos privados del taller
+uploads/
+backups/
+*.backup
+*.dump
+
+# Registros
+*.log
+
+# Visual Studio Code
+.vscode/
+
+# IntelliJ IDEA / Eclipse
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
